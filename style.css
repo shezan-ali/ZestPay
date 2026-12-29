@@ -414,6 +414,7 @@ h1 {
 }
 .micro {
   font-size: .875rem;
+  text-wrap: balance;
   color: var(--text-muted);
 }
 .showcase {
