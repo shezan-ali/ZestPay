@@ -922,6 +922,7 @@ form {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: clamp(8px, 1.5vw, 20px);
   margin-bottom: clamp(8px, 1.5vw, 20px);
 }
 /* ========== 9. FOOTER ========== */
@@ -988,12 +989,18 @@ footer {
   color: var(--text-main);
 }
 .foot-legal {
+  display: flex;
+  align-items: center;
+  width: 100%;
   border-top: 1px solid var(--border-light);
   margin-top: 40px;
   margin-inline: calc(var(--gutter-page) * -1);
   padding-inline: var(--gutter-page);
 }
 .legal {
+  display: flex;
+  align-items: center;
+  width: 100%;
   padding-top: 24px;
   padding-inline: var(--gutter-inner);
   color: var(--text-muted);
