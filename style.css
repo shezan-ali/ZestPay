@@ -409,11 +409,11 @@ h1 {
   gap: 16px;
   margin-top: 32px;
 }
-.hero-sta>* {
+.hero-sta > * {
   margin: 0 !important;
 }
 .micro {
-  font-size: .875rem;
+  font-size: 0.875rem;
   text-wrap: balance;
   color: var(--text-muted);
 }
@@ -999,7 +999,7 @@ footer {
 }
 .legal {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   width: 100%;
   padding-top: 24px;
   padding-inline: var(--gutter-inner);
